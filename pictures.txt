@@ -1,0 +1,130 @@
+# Kilnheart: list of every picture
+
+Original 3D anime action RPG in Unreal Engine 5. Concept render = the goal, not in the game yet. Real Unreal screenshot = the game today.
+
+## Contact sheets
+- 01a Oren and Characters: https://haimam89.github.io/kilnheart-visuals/sheets/01a.jpg
+- 01b Oren and Characters: https://haimam89.github.io/kilnheart-visuals/sheets/01b.jpg
+- 02a Combat and Fighting: https://haimam89.github.io/kilnheart-visuals/sheets/02a.jpg
+- 02b Combat and Fighting: https://haimam89.github.io/kilnheart-visuals/sheets/02b.jpg
+- 02c Combat and Fighting: https://haimam89.github.io/kilnheart-visuals/sheets/02c.jpg
+- 02d Combat and Fighting: https://haimam89.github.io/kilnheart-visuals/sheets/02d.jpg
+- 02e Combat and Fighting: https://haimam89.github.io/kilnheart-visuals/sheets/02e.jpg
+- 03a System and HUD: https://haimam89.github.io/kilnheart-visuals/sheets/03a.jpg
+- 03b System and HUD: https://haimam89.github.io/kilnheart-visuals/sheets/03b.jpg
+- 03c System and HUD: https://haimam89.github.io/kilnheart-visuals/sheets/03c.jpg
+- 04a Enemies and Bosses: https://haimam89.github.io/kilnheart-visuals/sheets/04a.jpg
+- 04b Enemies and Bosses: https://haimam89.github.io/kilnheart-visuals/sheets/04b.jpg
+- 04c Enemies and Bosses: https://haimam89.github.io/kilnheart-visuals/sheets/04c.jpg
+- 05a Shadow Army: https://haimam89.github.io/kilnheart-visuals/sheets/05a.jpg
+- 05b Shadow Army: https://haimam89.github.io/kilnheart-visuals/sheets/05b.jpg
+- 06a City and Environments: https://haimam89.github.io/kilnheart-visuals/sheets/06a.jpg
+- 06b City and Environments: https://haimam89.github.io/kilnheart-visuals/sheets/06b.jpg
+- 07 Dungeons and Gates: https://haimam89.github.io/kilnheart-visuals/sheets/07.jpg
+- 08a Story and Cinematics: https://haimam89.github.io/kilnheart-visuals/sheets/08a.jpg
+- 08b Story and Cinematics: https://haimam89.github.io/kilnheart-visuals/sheets/08b.jpg
+- 09a Inventory and Progression: https://haimam89.github.io/kilnheart-visuals/sheets/09a.jpg
+- 09b Inventory and Progression: https://haimam89.github.io/kilnheart-visuals/sheets/09b.jpg
+- 10 Audio, Effects and Details: https://haimam89.github.io/kilnheart-visuals/sheets/10.jpg
+
+## Single pictures
+- [CONCEPT RENDER] Run in. The camera sits behind his shoulder. The guard turns its head before it moves. https://haimam89.github.io/kilnheart-visuals/img/f01_run.jpg
+- [CONCEPT RENDER] Lock on. The camera keeps both in view, and the guard's name and health appear. https://haimam89.github.io/kilnheart-visuals/img/f02_lock.jpg
+- [CONCEPT RENDER] Light attack. Fast, right to left. The hit stops time for a blink. https://haimam89.github.io/kilnheart-visuals/img/f03_light1.jpg
+- [CONCEPT RENDER] Second light attack, back the other way. Each hit fills Heat. https://haimam89.github.io/kilnheart-visuals/img/f04_light2.jpg
+- [CONCEPT RENDER] Heavy to end the chain. After one light hit you get a different ending than after two. https://haimam89.github.io/kilnheart-visuals/img/f05_heavy.jpg
+- [CONCEPT RENDER] He swings, you dodge at the last moment. Colours turn cold, time slows, and your next hit is stronger. https://haimam89.github.io/kilnheart-visuals/img/f06_dodge.jpg
+- [CONCEPT RENDER] Block at the right moment. A ring, a bell sound, and the guard is thrown open. https://haimam89.github.io/kilnheart-visuals/img/f07_counter.jpg
+- [CONCEPT RENDER] Stagger. The porcelain cracks and falls. Now you can finish. https://haimam89.github.io/kilnheart-visuals/img/f08_stagger.jpg
+- [CONCEPT RENDER] Or use a skill first. Backdraft pulls the air in, then throws a flat sheet of flame. https://haimam89.github.io/kilnheart-visuals/img/f09_skill.jpg
+- [CONCEPT RENDER] Finisher. The camera drops low, the black bars close, and the blade goes through. https://haimam89.github.io/kilnheart-visuals/img/f10_finish.jpg
+- [CONCEPT RENDER] Raise him. Smoke pours out of the floor. "Stand again." https://haimam89.github.io/kilnheart-visuals/img/f11_raise.jpg
+- [CONCEPT RENDER] He stands up behind you. The Ledger writes it down at the side of the screen. https://haimam89.github.io/kilnheart-visuals/img/f12_stand.jpg
+- [REAL UNREAL SCREENSHOT] The new Oren in the engine. https://haimam89.github.io/kilnheart-visuals/img/r_face.jpg
+- [REAL UNREAL SCREENSHOT] The cathedral, walking to the gate. https://haimam89.github.io/kilnheart-visuals/img/r_hall.jpg
+- [REAL UNREAL SCREENSHOT] A light attack on a knight. https://haimam89.github.io/kilnheart-visuals/img/r_fight.jpg
+- [REAL UNREAL SCREENSHOT] Perfect dodge, then the hit. https://haimam89.github.io/kilnheart-visuals/img/r_dodge.jpg
+- [REAL UNREAL SCREENSHOT] Raising a knight. https://haimam89.github.io/kilnheart-visuals/img/r_raise.jpg
+- [REAL UNREAL SCREENSHOT] Raised soldiers standing with Oren. https://haimam89.github.io/kilnheart-visuals/img/r_army.jpg
+- [REAL UNREAL SCREENSHOT] Second Sun starting. https://haimam89.github.io/kilnheart-visuals/img/r_sun.jpg
+- [REAL UNREAL SCREENSHOT] Second Sun landing. https://haimam89.github.io/kilnheart-visuals/img/r_blast.jpg
+- [CONCEPT RENDER] Start of the chapter. Hunched, coal-worker's jacket, a cheap knife. https://haimam89.github.io/kilnheart-visuals/img/o_start.jpg
+- [CONCEPT RENDER] End of the chapter. Straight back, one iron shoulder, long torn coat, orange eyes, Coldtooth in hand. https://haimam89.github.io/kilnheart-visuals/img/o_late.jpg
+- [CONCEPT RENDER] His face. From the left: calm, sad, surprised, a small smile, angry, and calm after the awakening. https://haimam89.github.io/kilnheart-visuals/img/o_faces.jpg
+- [CONCEPT RENDER] Four sets of clothes: Porter's Jacket, Tram Guard Plate, Ashrunner Leathers, and the late look. https://haimam89.github.io/kilnheart-visuals/img/o_gear.jpg
+- [CONCEPT RENDER] Eight weapons. Top: Pawnshop Knife, Rail Spike, Registry Sword, Dockhook. Bottom: Coal Maul, Lamplighter, Frostbitten Sabre, Coldtooth. https://haimam89.github.io/kilnheart-visuals/img/o_weapons.jpg
+- [CONCEPT RENDER] In combat with the paired spikes: two cuts at once. https://haimam89.github.io/kilnheart-visuals/img/c_twin.jpg
+- [CONCEPT RENDER] Slipping past a Brute with Coldtooth. https://haimam89.github.io/kilnheart-visuals/img/c_perfect.jpg
+- [CONCEPT RENDER] The first time, at home, after he died. One tally mark is already there. https://haimam89.github.io/kilnheart-visuals/img/l_first.jpg
+- [CONCEPT RENDER] A new quest. A half-size sheet that waits until fighting ends. https://haimam89.github.io/kilnheart-visuals/img/l_quest.jpg
+- [CONCEPT RENDER] Level up. What went up, and points for you to spend. https://haimam89.github.io/kilnheart-visuals/img/l_level.jpg
+- [CONCEPT RENDER] Emergency. The world slows and the sheet slams down in front of him. https://haimam89.github.io/kilnheart-visuals/img/l_emergency.jpg
+- [CONCEPT RENDER] Status page. Five stats, each with a clear reward at 10 and 15. https://haimam89.github.io/kilnheart-visuals/img/m_stats.jpg
+- [CONCEPT RENDER] Skill page. Five skills, open or locked, and what each one costs. https://haimam89.github.io/kilnheart-visuals/img/m_skills.jpg
+- [CONCEPT RENDER] Knife: quick cuts, close range, small steps around the enemy. https://haimam89.github.io/kilnheart-visuals/img/u_dungeon.jpg
+- [CONCEPT RENDER] Finisher on a big crawler: he jumps on its back. https://haimam89.github.io/kilnheart-visuals/img/c_finisher.jpg
+- [CONCEPT RENDER] Blocking a Brute. Hold to block. Press late to counter. https://haimam89.github.io/kilnheart-visuals/img/c_block.jpg
+- [CONCEPT RENDER] Spark. A thin white needle, fast and straight. It interrupts. https://haimam89.github.io/kilnheart-visuals/img/s_spark.jpg
+- [CONCEPT RENDER] Smother. Black smoke with two ember eyes. Enemies lose you. https://haimam89.github.io/kilnheart-visuals/img/s_smother.jpg
+- [CONCEPT RENDER] Kiln Wall. Hot bricks stop one great blow. https://haimam89.github.io/kilnheart-visuals/img/s_wall.jpg
+- [CONCEPT RENDER] Second Sun, the ultimate. A slow white disc rises behind Oren, shadows stretch, and everything in front of him burns. https://haimam89.github.io/kilnheart-visuals/img/s_sun.jpg
+- [CONCEPT RENDER] Real size next to Oren. From the left: Oren, Cellar Crawler, Lantern Wisp, Glazed Guard, Mimic Hunter, Brute, Bellringer, Corvane. https://haimam89.github.io/kilnheart-visuals/img/e_scale.jpg
+- [CONCEPT RENDER] Cellar Crawler. Crouches, then jumps at your face. Step aside and hit its belly. https://haimam89.github.io/kilnheart-visuals/img/e_crawler.jpg
+- [CONCEPT RENDER] Brute. Both arms go up and the floor shows where they will land. https://haimam89.github.io/kilnheart-visuals/img/e_brute.jpg
+- [CONCEPT RENDER] Bellringer. Its bell sends out rings. Pass through them with a dodge. Lantern Wisps float around it. https://haimam89.github.io/kilnheart-visuals/img/e_bell.jpg
+- [CONCEPT RENDER] Mimic Hunter. Looks like someone you know, and speaks with a voice it stole. The head is wrong. https://haimam89.github.io/kilnheart-visuals/img/e_mimic.jpg
+- [CONCEPT RENDER] Real size next to Oren. From the left: Oren, Ticket Taker, Scarecrow King (hidden), Sleeper in Spores, Ice Plough, Nestwarden. https://haimam89.github.io/kilnheart-visuals/img/e_bosses.jpg
+- [CONCEPT RENDER] The Ticket Taker, in the drowned station. https://haimam89.github.io/kilnheart-visuals/img/b_ticket.jpg
+- [CONCEPT RENDER] The Ice Plough's entrance, on the frozen farm. https://haimam89.github.io/kilnheart-visuals/img/b_plough.jpg
+- [CONCEPT RENDER] The Nestwarden. She is guarding something, and that matters later. https://haimam89.github.io/kilnheart-visuals/img/b_nest.jpg
+- [CONCEPT RENDER] His entrance. He stands in front of the fire and waits for you. https://haimam89.github.io/kilnheart-visuals/img/b_corvane1.jpg
+- [CONCEPT RENDER] Phase two. The lights go out. You see only his gold seams and the sparks. https://haimam89.github.io/kilnheart-visuals/img/b_corvane2.jpg
+- [CONCEPT RENDER] Phase three. His memory comes back, and he jumps and strikes like a young man. https://haimam89.github.io/kilnheart-visuals/img/b_corvane3.jpg
+- [CONCEPT RENDER] The end. He kneels, and becomes your first commander. https://haimam89.github.io/kilnheart-visuals/img/b_kneel.jpg
+- [CONCEPT RENDER] The same knight before and after. https://haimam89.github.io/kilnheart-visuals/img/a_before.jpg
+- [CONCEPT RENDER] Close up: ember eyes, thin seams, smoke from the shoulders and floor. https://haimam89.github.io/kilnheart-visuals/img/a_soldier.jpg
+- [CONCEPT RENDER] Three soldiers fighting beside Oren. They pick targets, cover his back and use their own attacks. https://haimam89.github.io/kilnheart-visuals/img/a_fight.jpg
+- [CONCEPT RENDER] Formation before a charge. Corvane, in white, is the commander on the left. https://haimam89.github.io/kilnheart-visuals/img/a_form.jpg
+- [CONCEPT RENDER] The Soldiers page: who they are, grade, level, trait, and orders. https://haimam89.github.io/kilnheart-visuals/img/m_army.jpg
+- [CONCEPT RENDER] A gate in the main street. It opens like an eye. https://haimam89.github.io/kilnheart-visuals/img/w_gate.jpg
+- [CONCEPT RENDER] The Hunter Registry. The biggest gate is always visible in the sky. https://haimam89.github.io/kilnheart-visuals/img/w_registry.jpg
+- [CONCEPT RENDER] The coal yard where Oren works. https://haimam89.github.io/kilnheart-visuals/img/w_yard.jpg
+- [CONCEPT RENDER] Home. One room, a radio, a stove and Mira. https://haimam89.github.io/kilnheart-visuals/img/w_flat.jpg
+- [CONCEPT RENDER] Inside the Registry. The black lamp in the middle tests your rank. https://haimam89.github.io/kilnheart-visuals/img/w_reg_in.jpg
+- [CONCEPT RENDER] The cathedral when the crew finds it, frozen and silent. https://haimam89.github.io/kilnheart-visuals/img/w_cath_cold.jpg
+- [CONCEPT RENDER] The same room at the end, with the fire awake. This is the last arena. https://haimam89.github.io/kilnheart-visuals/img/w_cath.jpg
+- [CONCEPT RENDER] Early in the story: only the goal. No bars, no levels. https://haimam89.github.io/kilnheart-visuals/img/u_tunnel.jpg
+- [CONCEPT RENDER] Walking: close and low. Locked on: both fighters in view. Boss: far back, to feel the size. Finisher: tilted and close. Talking: over the shoulder. Scene: a planned shot. https://haimam89.github.io/kilnheart-visuals/img/g_cam.jpg
+- [CONCEPT RENDER] Mira, 15, his sister. She always notices. https://haimam89.github.io/kilnheart-visuals/img/t_mira.jpg
+- [CONCEPT RENDER] Brannick, the old shield-bearer who teaches him to survive. https://haimam89.github.io/kilnheart-visuals/img/t_brannick.jpg
+- [CONCEPT RENDER] Dagan, the crew leader. Warm, generous and deep in debt. https://haimam89.github.io/kilnheart-visuals/img/t_dagan.jpg
+- [CONCEPT RENDER] The last good night. Brannick, Tilly, Oren, Mira and Sefa at the noodle stall. https://haimam89.github.io/kilnheart-visuals/img/t_crew.jpg
+- [CONCEPT RENDER] Brannick's last fire. https://haimam89.github.io/kilnheart-visuals/img/t_last.jpg
+- [CONCEPT RENDER] The cast: Mira, Tilly, Sefa, Brannick, Dagan, Ines and Joss. https://haimam89.github.io/kilnheart-visuals/img/p_cast.jpg
+- [CONCEPT RENDER] Beginning, middle and end of the chapter. https://haimam89.github.io/kilnheart-visuals/img/x_levels.jpg
+- [CONCEPT RENDER] Training with Brannick, before everything. https://haimam89.github.io/kilnheart-visuals/img/h_train.jpg
+- [CONCEPT RENDER] The hunter card. Scratched metal, rank E, and your debts. It changes through the story. https://haimam89.github.io/kilnheart-visuals/img/u_register.jpg
+- [CONCEPT RENDER] A crew getting ready at a gate: crates, orders, nerves. https://haimam89.github.io/kilnheart-visuals/img/h_team.jpg
+- [CONCEPT RENDER] Two guilds. Lantern Hall is an old chapel with a lantern for every lost member. Meridian is glass, cameras and guards. https://haimam89.github.io/kilnheart-visuals/img/h_guilds.jpg
+- [CONCEPT RENDER] Start of a mission. https://haimam89.github.io/kilnheart-visuals/img/u_intro.jpg
+- [CONCEPT RENDER] The goal changes in the middle. The new line slides in at the right. https://haimam89.github.io/kilnheart-visuals/img/u_objective.jpg
+- [CONCEPT RENDER] Finished. "Paid." https://haimam89.github.io/kilnheart-visuals/img/u_reward.jpg
+- [CONCEPT RENDER] Failed. The words are cold, and the story remembers it. https://haimam89.github.io/kilnheart-visuals/img/u_fail.jpg
+- [CONCEPT RENDER] Quest page: main, daily, debt and hidden. https://haimam89.github.io/kilnheart-visuals/img/m_quests.jpg
+- [CONCEPT RENDER] Emergency quest: a gate opens in the market. Save people or chase the boss. https://haimam89.github.io/kilnheart-visuals/img/h_market.jpg
+- [CONCEPT RENDER] Your pack. Pick an item and compare it with what you wear. Green is better, red is worse. https://haimam89.github.io/kilnheart-visuals/img/m_pack.jpg
+- [CONCEPT RENDER] The pawnshop. If you are short, the knife goes on your tab. https://haimam89.github.io/kilnheart-visuals/img/u_shop.jpg
+- [CONCEPT RENDER] Finding a rare weapon. The room lights up in the colour of its quality. https://haimam89.github.io/kilnheart-visuals/img/u_loot.jpg
+- [CONCEPT RENDER] Day, evening, night, and the Cold Hour: the penalty when you miss a payment. Every fire in the city is out, and something else is walking. https://haimam89.github.io/kilnheart-visuals/img/g_time.jpg
+- [CONCEPT RENDER] The Cold Hour begins. https://haimam89.github.io/kilnheart-visuals/img/l_cold.jpg
+- [CONCEPT RENDER] Enter. https://haimam89.github.io/kilnheart-visuals/img/d_enter.jpg
+- [CONCEPT RENDER] Pass through. A short tunnel of light, with no loading screen if the PC can manage it. https://haimam89.github.io/kilnheart-visuals/img/d_through.jpg
+- [CONCEPT RENDER] Read the place. Someone stopped here with a lamp and never got up. https://haimam89.github.io/kilnheart-visuals/img/d_story.jpg
+- [CONCEPT RENDER] A hidden room, and treasure. https://haimam89.github.io/kilnheart-visuals/img/d_treasure.jpg
+- [CONCEPT RENDER] Beginning, first dungeon, the frozen cathedral, awakening, the army, the last battle. https://haimam89.github.io/kilnheart-visuals/img/g_story.jpg
+- [CONCEPT RENDER] The awakening. The furnace moves into his chest. https://haimam89.github.io/kilnheart-visuals/img/p_awake.jpg
+- [CONCEPT RENDER] Title screen. https://haimam89.github.io/kilnheart-visuals/img/u_title.jpg
+- [CONCEPT RENDER] Settings: shake, flashes, text size, colours, sound. https://haimam89.github.io/kilnheart-visuals/img/u_pause.jpg
+- [CONCEPT RENDER] Two saves, each with a picture. https://haimam89.github.io/kilnheart-visuals/img/u_save.jpg
+- [CONCEPT RENDER] Loading, with one line of story. https://haimam89.github.io/kilnheart-visuals/img/u_loading.jpg
+- [CONCEPT RENDER] The map, drawn in chalk and coal. https://haimam89.github.io/kilnheart-visuals/img/m_map.jpg
